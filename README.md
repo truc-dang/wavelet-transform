@@ -1,2 +1,2 @@
 # wavelet-transform
-A study of Fourier and wavelet transforms with MATLAB implementations and applications in time-frequency signal analysis.
+Time-frequency analysis of signals using the short-time Fourier transform (STFT) and continuous wavelet transform (CWT) in MATLAB.
