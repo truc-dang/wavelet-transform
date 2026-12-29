@@ -44,7 +44,8 @@ Unlike the fixed window used in STFT, the CWT uses scaled and translated wavelet
 [Example 2: Earthquake signal analysis using STFT and CWT](04-applications/earthquake.m)
 
 ## References
-- Computation: Methods for Complex Systems & Big Data*. Oxford University Press.
+- Kutz, J. N. (2013). *Data-Driven Modeling & Scientific Computation: Methods for Complex Systems & Big Data*. 
+  Oxford University Press.
 
 - Quarteroni, A., Sacco, R., & Saleri, F. (2007). "Foundations of Matrix Analysis." In *Numerical Mathematics* 
   (pp. 1–32). Springer.
