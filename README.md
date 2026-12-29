@@ -12,7 +12,7 @@ Through numerical experiments implemented in MATLAB, the project investigates th
 
 ### 1. Fourier Transform (FT)
 
-- Frequency analysis of noisy signals using the Fourier Transform (FT). [Frequency of the signal](01-fourier-transform/signal_magnitude.m)
+- Frequency analysis of noisy signals using the Fourier Transform (FT). [Frequency of the signal](01-fourier-transform/signal_magnitute.m)
   
 - The Fourier transform identifies the frequency components of a signal. However, its magnitude spectrum does not provide information about when these frequency components occur, limiting its effectiveness in analyzing nonstationary signals.
 [Limitations of FT](01-fourier-transform/fourier_transform_limitations)
